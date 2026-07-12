@@ -1,0 +1,14 @@
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\bin\Debug\net10.0\SistemaAtraccion.exe
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\bin\Debug\net10.0\SistemaAtraccion.deps.json
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\bin\Debug\net10.0\SistemaAtraccion.runtimeconfig.json
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\bin\Debug\net10.0\SistemaAtraccion.dll
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\bin\Debug\net10.0\SistemaAtraccion.pdb
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.AssemblyInfoInputs.cache
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.AssemblyInfo.cs
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.dll
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\refint\SistemaAtraccion.dll
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.pdb
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\SistemaAtraccion.genruntimeconfig.cache
+C:\Users\LAPTOP1\Documents\SistemaAtraccion\obj\Debug\net10.0\ref\SistemaAtraccion.dll
